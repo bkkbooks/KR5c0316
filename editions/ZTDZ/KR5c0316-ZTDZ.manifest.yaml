@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR5c0316/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0316/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 抱朴子神仙金汋經
+  date: '2015-08-29 00:55:57.850947'
+  source:
+    repository: kanripo
+    path: KR5c0316
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0316_000-ZTDZ.yaml, hash: 'sha256:6efdef5c1668ed20cfcdd48ddc8fc8b82cda47d939f13e9b0e70505d9f5751d6'}
+  - {seq: 1, filename: KR5c0316_001-ZTDZ.yaml, hash: 'sha256:4669f970592a8d86169379ac8856c39e2e123433812c56df8f17948a0ac0fef0'}
+  - {seq: 2, filename: KR5c0316_002-ZTDZ.yaml, hash: 'sha256:1bed71560cf17a1eeb39cb0f1976eff5b1002745cc3d26753485bdd85f6057ab'}
+  - {seq: 3, filename: KR5c0316_003-ZTDZ.yaml, hash: 'sha256:ab28f5d28edc2ce6f62eba0524b1867698ebd0511c91d8658e29ae4f80308930'}
+  - {seq: 4, filename: KR5c0316_004-ZTDZ.yaml, hash: 'sha256:8bef80b5b68ae95756e0091aec116c84ec8b718171577fcac98d09536299ffa7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0316_000-ZTDZ.markers.yaml, hash: 'sha256:8cde21eebc724b21efd80e8b8077167906be9778d3e497afe95866b463b185ff'}
+  - {seq: 1, role: markers, filename: assets/KR5c0316_001-ZTDZ.markers.yaml, hash: 'sha256:8737759e7635d733466e121b4c4df381eb47aef9fcde8bd0890315aba818911e'}
+  - {seq: 2, role: markers, filename: assets/KR5c0316_002-ZTDZ.markers.yaml, hash: 'sha256:d70fa0cc82b20616211cac72681a7bce29ea7a0f0ddfb77ab328fbc76ca68c43'}
+  - {seq: 3, role: markers, filename: assets/KR5c0316_003-ZTDZ.markers.yaml, hash: 'sha256:b2790cfba70a56edb20384cc8394d4232ccbc57c0a116a1938a07bb96a39cb58'}
+  - {seq: 4, role: markers, filename: assets/KR5c0316_004-ZTDZ.markers.yaml, hash: 'sha256:aa9f9a6a3887d34cb3e25b7b8fd077f3066078226b5051f9d050ab2bc96b8b52'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5c0316_SJB_001-190204a
+    span:
+    - body
+    - 0
+    - 2084
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5c0316_SJB_002-190206c
+    span:
+    - body
+    - 0
+    - 2011
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5c0316_SJB_003-190208c
+    span:
+    - body
+    - 0
+    - 63
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5c0316_SJB_004-190209a
+    span:
+    - body
+    - 0
+    - 5089
+  label: juan 004
+  type: section
+  level: 1
+hash: sha256:e8b6dbd617a6b4e4855289770d7cea8a756467de16ab080cd30b51680b67bb06

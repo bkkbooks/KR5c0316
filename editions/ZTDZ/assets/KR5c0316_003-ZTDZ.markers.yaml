@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR5c0316/ZTDZ/v1/markers/3
+seq: 3
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR5c0316_ZTDZ_003-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR5c0316_SJB_003-190208c01}
+  - {type: 'kr:newline', offset: 17, content: '
+
+      ', id: KR5c0316_ZTDZ_003-bkkkrnewl2}
+  - {type: line-break, offset: 17, content: '', id: KR5c0316_SJB_003-190208c02}
+  - {type: 'kr:newline', offset: 34, content: '
+
+      ', id: KR5c0316_ZTDZ_003-bkkkrnewl3}
+  - {type: line-break, offset: 34, content: '', id: KR5c0316_SJB_003-190208c03}
+  - {type: 'kr:newline', offset: 51, content: '
+
+      ', id: KR5c0316_ZTDZ_003-bkkkrnewl4}
+  - {type: line-break, offset: 51, content: '', id: KR5c0316_SJB_003-190208c04}
+  - {type: 'kr:newline', offset: 53, content: '
+
+      ', id: KR5c0316_ZTDZ_003-bkkkrnewl5}
+  - {type: line-break, offset: 53, content: '', id: KR5c0316_SJB_003-190208c05}
+  - {type: paragraph-break, offset: 63, content: '
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      ', id: KR5c0316_ZTDZ_003-bkkp1}
+  back: []
+hash: sha256:b2790cfba70a56edb20384cc8394d4232ccbc57c0a116a1938a07bb96a39cb58

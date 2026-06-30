@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR5c0316/HFL/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 尸者乎合之又當祭祭有圖法一卷在太清經末卷内具載所有下卷神丹法第一丹名丹華當先作玄黄用雄黄等細法標列之下卷耳抱朴子神仙金汋經卷中
+  hash: sha256:b4eb4e03aaf5fbe41e303c62da35f8d27b3169b201439b03e0de32631421baef
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5c0316_HFL_003-001a, image: hfl/0593/0593-146.png}
+metadata:
+  title: 抱朴子神仙金汋經
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+  date: '2015-08-29 00:55:57.850947'
+  source:
+    repository: kanripo
+    path: KR5c0316/KR5c0316_003.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:8459c23c209424c1c295004f71fb64e0cd24bedbf691a802ce5ef81ff5fc6269
