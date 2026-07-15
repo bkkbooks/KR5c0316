@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 尸者乎合之又當祭祭有圖法一卷在太清經末卷内具載所有下卷神丹法第一丹名丹華當先作玄黄用雄黄等細法標列之下卷耳抱朴子神仙金汋經卷中
-  hash: sha256:b4eb4e03aaf5fbe41e303c62da35f8d27b3169b201439b03e0de32631421baef
+  text: 尸者乎合之又當祭祭有圖法一卷在太清經末卷內具載所有下卷神丹法第一丹名丹華當先作玄黃用雄黃等細法標列之下卷耳抱朴子神仙金汋經卷中
+  hash: sha256:d7ea92c7d2837d60ba862a4c0791df1ab013624177aa4f2bf5cd0a3a0efdeda9
   markers:
   - {type: page-break, offset: 0, content: '', id: KR5c0316_HFL_003-001a, image: hfl/0593/0593-146.png}
 metadata:
@@ -22,4 +22,4 @@ metadata:
     CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
     YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
     HFL: http://img.kanripo.org/daoist/ztdz/
-hash: sha256:24eabc62c94779d5b719ff4962c982ed012af43cca2f7509a84bc77d499b867c
+hash: sha256:e35d686a4f6e94e6322c273314fbce227d53c3c30d5f4a3544f1e48d77fa6523
